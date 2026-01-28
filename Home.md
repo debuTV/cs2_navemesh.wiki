@@ -35,6 +35,7 @@ Instance.OnPlayerChat((event) => {
         init();//初始化
         pathfinder.debug(60);//在游戏中查看debug效果
     }
+});
 ```
 2.将PRINT_NAV_MESH设置为false，LOAD_STATIC_MESH设置为false。
 2.确认代码没问题后，在终端中输入以下代码打包文件
